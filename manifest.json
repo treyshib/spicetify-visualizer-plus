@@ -1,0 +1,7 @@
+{
+  "name": "Visualizer+",
+  "icon": "<svg height=\"24\" width=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M4 10h2v4H4zM8 6h2v12H8zM12 3h2v18h-2zM16 8h2v8h-2zM20 11h2v2h-2z\"/></svg>",
+  "active-icon": "<svg height=\"24\" width=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M3 9h3v6H3zM7.5 5h3v14h-3zM12 2h3v20h-3zM16.5 7h3v10h-3zM21 10h2v4h-2z\"/></svg>",
+  "subfiles": [],
+  "subfiles_extension": []
+}
